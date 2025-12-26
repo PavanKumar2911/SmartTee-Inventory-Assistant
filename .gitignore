@@ -1,0 +1,20 @@
+# PyCharm/IntelliJ idea files
+.idea/
+
+# Local Python virtual environment folders
+.venv/
+venv/
+venv_clean/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# Environment variable file containing secrets (MUST be ignored)
+.env
+
+# Ignore the SQL dump file itself
+smartteestore_table.sql
